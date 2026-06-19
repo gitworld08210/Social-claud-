@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "twitter-clone-social-platform"
+version = "0.1.0"
+description = "Legacy-Twitter-style social platform client (feed, reels, DM, live, calls) backed by a real backend via a Backend Integration Layer (BIL)."
+requires-python = ">=3.10"
+# Runtime dependencies are intentionally minimal: the client core (domain models,
+# controllers, realtime bus, media engine) is pure-Python and depends only on the
+# standard library. Concrete transport/backend SDKs are bound later inside the BIL.
+dependencies = []
+
+[project.optional-dependencies]
+# Test-only tooling. Hypothesis powers the property-based tests; pytest is the runner.
+# These never ship in the production runtime path.
+test = [
+    "pytest>=7.4",
+    "hypothesis>=6.90",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["twitter_clone*"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-ra"
+
+[tool.mypy]
+python_version = "3.10"
+packages = ["twitter_clone"]
+strict = true
+warn_unused_configs = true
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

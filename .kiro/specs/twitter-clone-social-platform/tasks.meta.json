@@ -1,0 +1,323 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Set up project structure and core domain models": [
+      {
+        "executionId": "27a34968-59f0-4a8e-8a6e-d2e4419f5603",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867031290
+      },
+      {
+        "executionId": "27a34968-59f0-4a8e-8a6e-d2e4419f5603",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867426907
+      }
+    ],
+    "2.1 Define BIL interface contracts": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568502
+      },
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867582273
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626001
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867659910
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867934819
+      }
+    ],
+    "2.2 Implement wire <-> domain payload encode/decode": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568506
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626006
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867935842
+      }
+    ],
+    "2.4 Implement test-only fake BIL adapters": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568509
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626012
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867936854
+      }
+    ],
+    "3.1 Implement Auth Manager": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568513
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626016
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867939130
+      }
+    ],
+    "3.2 Implement BIL outbound request plumbing": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568517
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626021
+      }
+    ],
+    "4.1 Implement Feed Controller and `loadNextFeedPage`": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568520
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626025
+      }
+    ],
+    "5. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568524
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626031
+      }
+    ],
+    "6.1 Implement Reels loading, pagination, and impression reporting": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568528
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626034
+      }
+    ],
+    "6.2 Implement playback focus and window management": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568531
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626039
+      }
+    ],
+    "7.1 Implement `sendMessage` and status lifecycle": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568535
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626043
+      }
+    ],
+    "7.2 Implement conversation message ordering and optimistic replacement": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568538
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626048
+      }
+    ],
+    "8. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568544
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626053
+      }
+    ],
+    "9.1 Implement realtime event dispatch": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568548
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626057
+      }
+    ],
+    "9.2 Implement DM realtime handlers": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568552
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626062
+      }
+    ],
+    "10.1 Implement reconnect, re-subscribe/flush, and disconnected queueing": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568556
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626066
+      }
+    ],
+    "11.1 Implement broadcast, watch, lifecycle, viewer count, and live chat": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568560
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626071
+      }
+    ],
+    "12.1 Implement the call state machine": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568564
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626075
+      }
+    ],
+    "12.2 Implement signaling lifecycle and media controls": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568567
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626079
+      }
+    ],
+    "13.1 Implement media upload and interruption handling": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568571
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626083
+      }
+    ],
+    "14.1 Implement legacy three-column and mobile bottom-tab layouts": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568575
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626089
+      }
+    ],
+    "15. Checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568580
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626093
+      }
+    ],
+    "16.1 Wire the application composition root": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568584
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626098
+      }
+    ],
+    "17. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "0f5fcd77-8cd1-4484-9f57-959ad5367808",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867568587
+      },
+      {
+        "executionId": "76a987c6-303a-4284-829f-5be5518bb6d5",
+        "chatSessionId": "04be8ffa-346d-4a41-9a71-50e5137d706b",
+        "timestamp": 1781867626102
+      }
+    ]
+  }
+}
